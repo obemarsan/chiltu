@@ -94,7 +94,7 @@ Ver detalle de trazabilidad en [`docs/DATOS_FUENTE.md`](docs/DATOS_FUENTE.md).
 ## Licencias
 
 - **Software**: [CC BY-NC 4.0](LICENSE.txt) — uso académico no comercial con atribución.
-- **Datos**: ODbL 1.0 — atribuir BIOPROSGEN-UNTELS y citar RD D000148-2025-MIDAGRI-SERFOR-DGGSPFFS-DGSPF (cód. autorización AUT-IFL-2025-076).
+- **Datos**: CC BY-NC 4.0 — atribuir BIOPROSGEN-UNTELS y citar RD D000148-2025-MIDAGRI-SERFOR-DGGSPFFS-DGSPF (cód. autorización AUT-IFL-2025-076).
 - **Documentación**: CC BY 4.0.
 
 ---
